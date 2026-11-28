@@ -257,7 +257,6 @@ nav.tabs{position:sticky;top:0;z-index:6;background:rgba(5,11,26,.86);backdrop-f
         <span class="chip">Sfax, Tunisia</span>
         <span class="chip">On-site · relocation</span>
       </div>
-      <div class="proof"><div><b>1 day → 5 s</b><span>rendering</span></div><div><b>14,000+</b><span>pages</span></div><div><b>300+</b><span>E2E scenarios</span></div><div><b id="projcount">20+</b><span>projects shipped</span></div></div>
       <div class="cta">
         <a class="btn main" href="#contact">Let's talk</a>
         <a class="btn alt" href="#work">See my work</a>
@@ -977,7 +976,6 @@ const NO_DB = new Set(["Browser extensions for editors","Version preview, no red
 eras.forEach((e,i)=>{ if (/Finanztip|CHECK24|founder/.test(eraInfo[i].co)) e.querySelectorAll(".card h3").forEach(h=>{ const g=TAG[h.textContent.trim()]; if (g && !g.includes("Quality & CI/CD")) g.push("Quality & CI/CD"); }); });
 Object.keys(TAG).forEach(t=>{ const g=TAG[t]; if (!NO_DB.has(t) && !g.includes("Databases") && g.some(x=>["Laravel","Symfony","TYPO3","Ruby on Rails","WoltLab"].includes(x))) g.push("Databases"); });
 pool.forEach(p=>p.stk = TAG[p.t] || []);
-$("projcount").textContent = pool.length;
 const keys = Object.keys(STK);
 const cnav = $("eranav"), snav = $("stacknav"), view = $("stackview");
 let co = "all", sk = "all";
